@@ -1,8 +1,7 @@
 # whitworth-org Homebrew tap
 
 ```sh
-brew tap whitworth-org/tap
-brew install pinentry-darwin
+brew install whitworth-org/tap/pinentry-darwin
 ```
 
 | Formula | Description |
